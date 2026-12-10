@@ -1,0 +1,20 @@
+caso,humedad,temperatura,lluvia,hora,esperado
+1,-5,-3,true,-2,No Regar
+2,5,15,false,8,ESPACIO
+3,15,32,false,14,Posponer Riego
+4,30,4.9,false,20,ESPACIO
+5,50,5,true,30,ESPACIO
+6,80,25,false,-1,ESPACIO
+7,120,25.1,true,0,ESPACIO
+8,-0.1,32,false,11,Riego Intenso
+9,0,-3,true,12,Riego Critico
+10,9.9,32,false,16,Riego Critico
+11,10,15,false,17,ESPACIO
+12,19.9,32,false,23,Riego Intenso
+13,20,32,false,24,Riego Ligero
+14,40,25.1,false,8,Riego Ligero
+15,40.1,15,true,20,ESPACIO
+16,60,4.9,false,11,ESPACIO
+17,60.1,-3,false,0,Drenaje de Emergencia
+18,100,5,true,17,ESPACIO
+19,100.1,-3,false,23,Drenaje de Emergencia

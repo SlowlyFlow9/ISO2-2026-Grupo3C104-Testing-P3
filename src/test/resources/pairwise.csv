@@ -1,0 +1,248 @@
+caso,humedad,temperatura,lluvia,hora,esperado
+1,-5,32,false,-2,Riego Intenso
+2,-5,5,true,8,No Regar
+3,-5,25,false,14,Riego Critico
+4,-5,25.1,true,20,No Regar
+5,-5,4.9,false,30,ESPACIO
+6,-5,-3,false,-1,ESPACIO
+7,-5,4.9,true,0,No Regar
+8,-5,25.1,true,11,No Regar
+9,-5,4.9,true,12,Riego Critico
+10,-5,15,true,16,Riego Critico
+11,-5,15,false,17,ESPACIO
+12,-5,25.1,false,23,Riego Intenso
+13,-5,25.1,true,24,No Regar
+14,5,32,true,-2,No Regar
+15,5,25,true,8,No Regar
+16,5,32,true,14,Riego Critico
+17,5,-3,false,20,ESPACIO
+18,5,-3,false,30,ESPACIO
+19,5,25.1,true,-1,No Regar
+20,5,-3,true,0,No Regar
+21,5,5,true,11,No Regar
+22,5,4.9,true,12,Riego Critico
+23,5,-3,false,16,Riego Critico
+24,5,25,false,17,ESPACIO
+25,5,25,false,23,ESPACIO
+26,5,15,false,24,ESPACIO
+27,15,-3,false,-2,ESPACIO
+28,15,5,true,8,No Regar
+29,15,32,true,14,Posponer Riego
+30,15,4.9,false,20,ESPACIO
+31,15,-3,true,30,No Regar
+32,15,15,false,-1,ESPACIO
+33,15,15,true,0,No Regar
+34,15,32,true,11,No Regar
+35,15,32,false,12,Posponer Riego
+36,15,25.1,true,16,Posponer Riego
+37,15,25,false,17,ESPACIO
+38,15,32,false,23,Riego Intenso
+39,15,25.1,true,24,No Regar
+40,30,15,true,-2,No Regar
+41,30,32,false,8,Riego Ligero
+42,30,25.1,false,14,Posponer Riego
+43,30,5,true,20,No Regar
+44,30,-3,false,30,ESPACIO
+45,30,-3,false,-1,ESPACIO
+46,30,25.1,true,0,No Regar
+47,30,25,true,11,No Regar
+48,30,32,true,12,Posponer Riego
+49,30,4.9,true,16,Posponer Riego
+50,30,4.9,true,17,No Regar
+51,30,25,false,23,ESPACIO
+52,30,5,false,24,ESPACIO
+53,50,25,true,-2,ESPACIO
+54,50,32,false,8,ESPACIO
+55,50,4.9,false,14,Posponer Riego
+56,50,-3,true,20,ESPACIO
+57,50,25,true,30,ESPACIO
+58,50,32,true,-1,ESPACIO
+59,50,15,true,0,ESPACIO
+60,50,15,true,11,ESPACIO
+61,50,25.1,false,12,Posponer Riego
+62,50,25,false,16,Posponer Riego
+63,50,15,true,17,ESPACIO
+64,50,5,false,23,ESPACIO
+65,50,4.9,true,24,ESPACIO
+66,80,25,true,-2,ESPACIO
+67,80,-3,true,8,Drenaje de Emergencia
+68,80,25,true,14,Posponer Riego
+69,80,5,true,20,ESPACIO
+70,80,15,true,30,ESPACIO
+71,80,15,false,-1,ESPACIO
+72,80,25.1,false,0,ESPACIO
+73,80,4.9,true,11,Drenaje de Emergencia
+74,80,25,false,12,Posponer Riego
+75,80,32,true,16,Posponer Riego
+76,80,5,false,17,ESPACIO
+77,80,4.9,true,23,Drenaje de Emergencia
+78,80,25,false,24,ESPACIO
+79,120,4.9,true,-2,Drenaje de Emergencia
+80,120,-3,true,8,Drenaje de Emergencia
+81,120,4.9,false,14,Posponer Riego
+82,120,5,false,20,ESPACIO
+83,120,4.9,false,30,Drenaje de Emergencia
+84,120,25,true,-1,ESPACIO
+85,120,-3,true,0,Drenaje de Emergencia
+86,120,32,true,11,ESPACIO
+87,120,15,true,12,Posponer Riego
+88,120,-3,false,16,Posponer Riego
+89,120,25.1,true,17,ESPACIO
+90,120,15,false,23,ESPACIO
+91,120,4.9,true,24,Drenaje de Emergencia
+92,-0.1,25.1,false,-2,Riego Intenso
+93,-0.1,-3,true,8,No Regar
+94,-0.1,5,true,14,Riego Critico
+95,-0.1,32,true,20,No Regar
+96,-0.1,15,false,30,ESPACIO
+97,-0.1,25,true,-1,No Regar
+98,-0.1,-3,true,0,No Regar
+99,-0.1,15,true,11,No Regar
+100,-0.1,-3,true,12,Riego Critico
+101,-0.1,25,false,16,Riego Critico
+102,-0.1,32,false,17,Riego Intenso
+103,-0.1,25,false,23,ESPACIO
+104,-0.1,4.9,false,24,ESPACIO
+105,0,5,true,-2,No Regar
+106,0,25.1,true,8,No Regar
+107,0,4.9,true,14,Riego Critico
+108,0,-3,false,20,ESPACIO
+109,0,25,false,30,ESPACIO
+110,0,25.1,false,-1,Riego Intenso
+111,0,25.1,false,0,Riego Intenso
+112,0,25.1,false,11,Riego Intenso
+113,0,25.1,false,12,Riego Critico
+114,0,4.9,false,16,Riego Critico
+115,0,32,true,17,No Regar
+116,0,15,false,23,ESPACIO
+117,0,-3,false,24,ESPACIO
+118,9.9,4.9,false,-2,ESPACIO
+119,9.9,32,true,8,No Regar
+120,9.9,25.1,true,14,Riego Critico
+121,9.9,25,false,20,ESPACIO
+122,9.9,4.9,true,30,No Regar
+123,9.9,25.1,true,-1,No Regar
+124,9.9,25,true,0,No Regar
+125,9.9,15,true,11,No Regar
+126,9.9,15,false,12,Riego Critico
+127,9.9,5,true,16,Riego Critico
+128,9.9,-3,true,17,No Regar
+129,9.9,4.9,false,23,ESPACIO
+130,9.9,25,true,24,No Regar
+131,10,-3,false,-2,ESPACIO
+132,10,25.1,false,8,Riego Intenso
+133,10,5,true,14,Posponer Riego
+134,10,-3,false,20,ESPACIO
+135,10,5,true,30,No Regar
+136,10,15,false,-1,ESPACIO
+137,10,4.9,false,0,ESPACIO
+138,10,32,true,11,No Regar
+139,10,25,true,12,Posponer Riego
+140,10,4.9,true,16,Posponer Riego
+141,10,25.1,true,17,No Regar
+142,10,15,true,23,No Regar
+143,10,5,true,24,No Regar
+144,19.9,15,false,-2,ESPACIO
+145,19.9,32,false,8,Riego Intenso
+146,19.9,15,true,14,Posponer Riego
+147,19.9,25,true,20,No Regar
+148,19.9,5,false,30,ESPACIO
+149,19.9,5,false,-1,ESPACIO
+150,19.9,32,false,0,Riego Intenso
+151,19.9,-3,true,11,No Regar
+152,19.9,32,false,12,Posponer Riego
+153,19.9,25.1,true,16,Posponer Riego
+154,19.9,25,true,17,No Regar
+155,19.9,4.9,true,23,No Regar
+156,19.9,5,false,24,ESPACIO
+157,20,5,false,-2,ESPACIO
+158,20,4.9,false,8,ESPACIO
+159,20,4.9,true,14,Posponer Riego
+160,20,4.9,false,20,ESPACIO
+161,20,32,false,30,Riego Ligero
+162,20,4.9,true,-1,No Regar
+163,20,5,true,0,No Regar
+164,20,25.1,false,11,Riego Ligero
+165,20,25,false,12,Posponer Riego
+166,20,-3,false,16,Posponer Riego
+167,20,5,true,17,No Regar
+168,20,25.1,true,23,No Regar
+169,20,15,false,24,ESPACIO
+170,40,32,false,-2,Riego Ligero
+171,40,15,false,8,ESPACIO
+172,40,-3,false,14,Posponer Riego
+173,40,15,false,20,ESPACIO
+174,40,25.1,false,30,Riego Ligero
+175,40,15,false,-1,ESPACIO
+176,40,5,false,0,ESPACIO
+177,40,4.9,true,11,ESPACIO
+178,40,5,true,12,Posponer Riego
+179,40,32,false,16,Posponer Riego
+180,40,25.1,false,17,Riego Ligero
+181,40,4.9,false,23,ESPACIO
+182,40,25,true,24,ESPACIO
+183,40.1,4.9,false,-2,ESPACIO
+184,40.1,-3,true,8,ESPACIO
+185,40.1,25,false,14,Posponer Riego
+186,40.1,15,true,20,ESPACIO
+187,40.1,-3,false,30,ESPACIO
+188,40.1,5,true,-1,ESPACIO
+189,40.1,-3,true,0,ESPACIO
+190,40.1,25.1,false,11,ESPACIO
+191,40.1,25,true,12,Posponer Riego
+192,40.1,4.9,true,16,Posponer Riego
+193,40.1,15,false,17,ESPACIO
+194,40.1,32,true,23,ESPACIO
+195,40.1,-3,true,24,ESPACIO
+196,60,25,false,-2,ESPACIO
+197,60,-3,true,8,ESPACIO
+198,60,4.9,false,14,Posponer Riego
+199,60,15,true,20,ESPACIO
+200,60,32,false,30,ESPACIO
+201,60,32,false,-1,ESPACIO
+202,60,5,true,0,ESPACIO
+203,60,32,false,11,ESPACIO
+204,60,5,true,12,Posponer Riego
+205,60,25.1,false,16,Posponer Riego
+206,60,25.1,true,17,ESPACIO
+207,60,-3,true,23,ESPACIO
+208,60,-3,false,24,ESPACIO
+209,60.1,5,false,-2,ESPACIO
+210,60.1,5,true,8,ESPACIO
+211,60.1,15,true,14,Posponer Riego
+212,60.1,5,true,20,ESPACIO
+213,60.1,-3,true,30,Drenaje de Emergencia
+214,60.1,32,false,-1,ESPACIO
+215,60.1,32,true,0,ESPACIO
+216,60.1,25,true,11,ESPACIO
+217,60.1,5,false,12,Posponer Riego
+218,60.1,4.9,true,16,Posponer Riego
+219,60.1,15,false,17,ESPACIO
+220,60.1,32,false,23,ESPACIO
+221,60.1,25.1,false,24,ESPACIO
+222,100,5,false,-2,ESPACIO
+223,100,4.9,true,8,Drenaje de Emergencia
+224,100,4.9,true,14,Posponer Riego
+225,100,15,true,20,ESPACIO
+226,100,-3,false,30,Drenaje de Emergencia
+227,100,25,false,-1,ESPACIO
+228,100,25,false,0,ESPACIO
+229,100,15,false,11,ESPACIO
+230,100,-3,true,12,Posponer Riego
+231,100,-3,false,16,Posponer Riego
+232,100,5,false,17,ESPACIO
+233,100,25.1,false,23,ESPACIO
+234,100,32,false,24,ESPACIO
+235,100.1,4.9,true,-2,Drenaje de Emergencia
+236,100.1,25,true,8,ESPACIO
+237,100.1,25.1,true,14,Posponer Riego
+238,100.1,4.9,false,20,Drenaje de Emergencia
+239,100.1,-3,true,30,Drenaje de Emergencia
+240,100.1,4.9,false,-1,Drenaje de Emergencia
+241,100.1,5,true,0,ESPACIO
+242,100.1,25,false,11,ESPACIO
+243,100.1,15,true,12,Posponer Riego
+244,100.1,32,false,16,Posponer Riego
+245,100.1,-3,true,17,Drenaje de Emergencia
+246,100.1,-3,true,23,Drenaje de Emergencia
+247,100.1,25,true,24,ESPACIO
