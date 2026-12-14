@@ -54,7 +54,13 @@ public class Problema3Test {
         "50,  15, false, 14, Posponer Riego",
         "50,  15, false, 20, ESPACIO",
         "5,   15, false,  8, ESPACIO",
-        "5,   15, true,   8, No Regar"
+        "5,   15, true,   8, No Regar",
+        "30,  30, false,  8, Riego Ligero",
+        "15,  15, false,  8, ESPACIO",
+        "50,  30, false,  8, ESPACIO",
+        "50,  15, true,   8, ESPACIO",
+        "50,   2, false,  8, ESPACIO",
+        "80,  15, false,  8, ESPACIO"
     })
     void pruebaDecisionesYLimites(double humedad, double temperatura,
                                  boolean lluvia, int hora, String esperado) {
